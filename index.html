@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>EEWmap - v1.1.6</title>
+<title>EEWmap - v1.2.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -349,7 +349,7 @@ body {
           <button id="zoomOut" aria-label="縮小">−</button>
           <button id="reset" aria-label="初期表示">↺</button>
         </div>
-        <div id="copyright">地図：「予報区等GISデータ」（気象庁）を加工して作成｜EEWmap v1.1.6 ©えこらー</div>
+        <div id="copyright">地図：「予報区等GISデータ」（気象庁）を加工して作成｜EEWmap v1.2.1 ©えこらー</div>
       </section>
     </main>
     <div id="statusBadges">
@@ -370,14 +370,14 @@ body {
 </div>
 
 <audio id="alertAudio" preload="auto">
-  <source src="https://earthquake-info-bot.github.io/EEWmap/Warning-Siren03-01(High-Mid).mp3" type="audio/mpeg">
+  <source src="./Warning-Siren03-01(High-Mid).mp3" type="audio/mpeg">
 </audio>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script>
 "use strict";
 
-const GEOJSON_URL = "https://earthquake-info-bot.github.io/EEWmap/eew-fuken.json";
+const GEOJSON_URL = "./geojson/eew-fuken.json";
 const API_URL = "https://api-v2-sandbox.p2pquake.net/v2/history?codes=556&limit=1";
 const POLL_INTERVAL = 3000;
 const EXPIRATION_TIME = 15 * 60 * 1000;
